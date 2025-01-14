@@ -1,5 +1,5 @@
-**EaglercraftX Client Collections**
-**https://www.eaglercraft.win**
+**EaglercraftX Client Collections**  
+**https://www.eaglercraft.win**  
 Welcome to the Wiki.  
 This wiki will continue to be updated with new information.
 
