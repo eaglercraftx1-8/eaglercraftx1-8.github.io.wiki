@@ -1,1 +1,1 @@
-This page will show you how to make a wiki that pushes your gitea repo to github.
+This page will show you how to make a wiki that pushes your gitea repository to github.
