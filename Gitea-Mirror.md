@@ -1,0 +1,1 @@
+This page will show you how to make a repository that automatically syncs/mirrors with our repository to keep yours up to date. You should only do this if you will not change any code because this will push our changes **automatically**.
